@@ -1,0 +1,20 @@
+{
+  "name": "cube_http_client",
+  "package": "cube-http-client",
+  "version": "1.0.0",
+  "title": "مكتبة cube_http_client — مكتبة cube_http للغة APL للغة APL",
+  "description": "مكتبة cube_http للغة APL. كلمات عربية للغة APL تلف حزمة cube_http.",
+  "entry": "cube_http_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cube-http-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cube_http_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cube_http_client"
+}
